@@ -1,18 +1,9 @@
 
 # 👋 Hello there! I'm **Tain Yan Tun (DEREK)** 
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=TainYanTun&amp;hide_border=true&amp;border_radius=12&amp;theme=github-dark" />
-    <img alt="GitHub streak" height="140" src="https://streak-stats.demolab.com/?user=TainYanTun&amp;hide_border=true&amp;border_radius=12&amp;theme=github-light" />
-  </picture>
-</p>
-
 [![Profile Views](https://komarev.com/ghpvc/?username=TainYanTun&color=6366f1&label=Profile+Views&style=flat-square)](https://github.com/TainYanTun)
 [![GitHub Followers](https://img.shields.io/github/followers/TainYanTun?color=6366f1&label=Followers&style=flat-square)](https://github.com/TainYanTun?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/TainYanTun?color=6366f1&label=Stars&style=flat-square)](https://github.com/TainYanTun)
-
----
 
 ## About Me
 
